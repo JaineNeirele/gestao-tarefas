@@ -18,7 +18,7 @@ Aplicação de gestão de tarefas em Java desenvolvida com Maven e testes unitá
 
 ## Como executar os testes
 
-Podes correr a classe `TarefaServiceTest` diretamente no IDE (IntelliJ IDEA) ou via terminal com Maven:
+Pode rodar a classe `TarefaServiceTest` diretamente no IDE (IntelliJ IDEA) ou via terminal com Maven:
 
 ```bash
 mvn test
